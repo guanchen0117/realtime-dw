@@ -1,0 +1,47 @@
+INSERT INTO test_realtime_dwd.dwd_ad_info_realtime_d0_35
+SELECT
+     app_id
+    ,gid
+    ,vid
+    ,request_id
+    ,time_stamp
+    ,server_time
+    ,placement_id
+    ,request_ip
+    ,ad_source_channel
+    ,os
+    ,ip
+    ,ad_source_channel_name
+    ,ad_type
+    ,api_app_id
+    ,api_placement_id
+    ,api_deal_id
+    ,campain_id
+    ,creat_id
+    ,flow_access_mode
+    ,error_info_reason
+    ,device_info_longitude
+    ,device_info_latitude
+    ,device_info_network_type
+    ,alg_video_time
+    ,analysis_sdk_interact_type
+    ,analysis_adver_app_id
+    ,adx_trans_ad_type
+    ,ssp_request_ad_count
+    ,adx_expected_floor_media
+    ,adx_floor_price_strategy
+    ,hb_id
+    ,hb_type
+    ,bid_cur_for_ssp
+    ,hb_price_for_ssp_ori
+    ,hb_price_for_ssp
+    ,payload
+    ,unique_id
+    ,idfa
+    ,imei
+    ,msa_oaid
+    ,substr(server_time,1,10)
+    ,substr(server_time,12,2)
+    ,'sigmob_else' AS category
+FROM
+    realtime_dwd.kafka_dwd_ad_info_realtime_d0_35

@@ -1,0 +1,34 @@
+INSERT INTO realtime_dwd.dwd_ad_info_realtime_d0_34
+SELECT
+     vid
+    ,request_id
+    ,time_stamp
+    ,server_time
+    ,request_ip
+    ,app_id
+    ,ad_source_channel
+    ,placement_id
+    ,os
+    ,ip
+    ,app_info_publisher_id
+    ,bid_cur_for_ssp
+    ,bid_loss_code
+    ,hb_price_for_ssp_ori
+    ,hb_price_for_ssp
+    ,hb_id
+    ,hb_flow_access_mode
+    ,hb_type
+    ,hb_app_win_price
+    ,hb_app_callback_result
+    ,hb_win_platform_code
+    ,payload
+    ,hb_platform
+    ,alg_exchange_rate
+    ,unique_id
+    ,ssp_request_id
+    ,api_placement_id
+    ,dsp_sell_type
+    ,substr(server_time,1,10)
+    ,substr(server_time,12,2)
+FROM
+    realtime_dwd.kafka_dwd_ad_info_realtime_d0_34

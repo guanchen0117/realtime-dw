@@ -1,0 +1,21 @@
+# Default ignored files
+/.idea/workspace.xml
+target/
+*.jar
+*.war
+*.zip
+*.tar.gz
+*.log
+### IntelliJ IDEA ###
+.idea
+*.iws
+*.iml
+*.ipr
+
+### NetBeans ###
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+/build/
